@@ -1,0 +1,1 @@
+Remover el .gradle del proyecto
