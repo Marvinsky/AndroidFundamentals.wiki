@@ -7,3 +7,6 @@ Service:
 * Puede vincularse ("bind") a un activity.
 * Se inician y se paran mediante intents, ya sean explicitos o de accion.
 Es apto para aplicaciones como VOIP u otras que tengan que quedar permanentemente en segundo plano.
+
+Apps: 
+VOIP: Whatsapp, facebook. Ya que reciben llamadas en cualquier momento y tienen un servicio que siempre esta conectado y haciendo disponible su broadcast de servicio VOIP.
